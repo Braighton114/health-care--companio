@@ -1,0 +1,51 @@
+:root{
+	--bg:#5b2e8a;
+	--card:#fff;
+	--muted:rgba(0,0,0,0.6);
+	--accent:#8b5cf6;
+	--success:#16a34a;
+	--danger:#dc2626;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+	margin:0;
+	font-family:Segoe UI, Roboto, Arial, sans-serif;
+	background:linear-gradient(180deg,var(--bg),#3b1a63);
+	color:var(--muted);
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	padding:24px;
+}
+header{position:fixed;top:16px;left:24px;right:24px;text-align:left;color:#fff}
+header h1{margin:0;font-size:20px}
+header .subtitle{margin:4px 0 0;font-size:13px;opacity:0.9}
+.app{max-width:760px;width:100%;margin-top:56px}
+.card{background:var(--card);border-radius:10px;padding:20px;box-shadow:0 8px 30px rgba(0,0,0,0.25);}
+.question{color:#222;margin:8px 0 12px}
+.progress{font-size:13px;color:var(--muted);margin-bottom:6px}
+.choices{list-style:none;padding:0;margin:0 0 12px}
+.choice{
+	display:flex;align-items:center;gap:12px;padding:12px;border-radius:8px;margin-bottom:8px;cursor:pointer;border:1px solid #eee;background:#fafafa
+}
+.choice:hover{box-shadow:0 2px 8px rgba(0,0,0,0.06)}
+.choice input{display:none}
+.choice .label{flex:1;color:#222}
+.choice.correct{border-color:var(--success);background:linear-gradient(90deg,#ecfdf5,#f0fff4)}
+.choice.wrong{border-color:var(--danger);background:linear-gradient(90deg,#fff5f5,#fff8f8)}
+.feedback{padding:12px;border-radius:8px;font-size:14px;margin-bottom:12px}
+.feedback.success{background:#ecfdf5;color:var(--success);border:1px solid rgba(22,163,74,0.12)}
+.feedback.error{background:#fff5f5;color:var(--danger);border:1px solid rgba(220,38,38,0.12)}
+.controls{display:flex;gap:8px;align-items:center}
+.btn{background:var(--accent);color:#fff;padding:8px 12px;border-radius:8px;border:none;cursor:pointer}
+.btn.secondary{background:transparent;color:var(--muted);border:1px solid rgba(0,0,0,0.06)}
+.btn:disabled{opacity:0.5;cursor:not-allowed}
+.hidden{display:none}
+.summary-list{list-style:none;padding:0}
+.summary-item{padding:10px;border-bottom:1px solid #f0f0f0}
+
+@media (max-width:520px){
+	.card{padding:14px}
+	header h1{font-size:18px}
+}
